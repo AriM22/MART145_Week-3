@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<title>Projects / Ari Miller</title>
+	
+	<link rel="stylesheet" href="style.css">
+	
+</head>
+
+<body>
+<!-- Navigation -->
+	<header>
+		<nav class="navbar">
+			<a href="index.html" class="logo">Ari Miller / Portfolio</a>
+		
+			<ul class="nav-links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="projects.html">Projects</a></li>
+				<li><a href="about.html">About Me</a></li>
+			</ul>
+		</nav>
+	</header>
+	
+	<!-- Projects Introduction -->
+	<section class="welcome">
+		<p class="welcome-label">MY WORK</p>
+		
+		<h1>Projects</h1>
+		
+		<p>
+			A look at the websites and projects I have developed throughout my web design class.
+		</p>
+		
+	</section>
+	
+	<!-- PROJECT 1: ARI'S BAKING BLOG -->
+	<section class="project-entry">
+	
+		<div class="project-image">
+			<img src="images/baking-preview.jpg" alt="Preview of Ari's Baking Blog">
+		</div>
+		
+		<div class="project-info">
+			<p class="project-number">01 / HTML & CSS</p>
+			<h2>Ari's Baking Blog</h2>
+			<p>
+				A five-page website that I built to show my interest in baking. This website features my favorite recipes, personal content, all of my recent bakes, and access to my newsletter.
+				
+				
+			</p>
+			<h3>My Requirments</h3>
+			<ul>
+				<li>A home page that links to other pages</li>
+				<li>The file names to be named with the .html extensions</li>
+				<li>To validate the pages</li>
+				<li>Use several images</li>
+				<li>Upload all the files to GitHub respository</li>
+			</ul>
+			
+			<h3>What I Learned</h3>
+			
+			<p>
+				This beginning project for MART145 helped me develop my understanding of HTML and CSS. I was able to organize a website that has a consistent design across multiple pages.
+			</p>
+			
+			<a href="../fivepagews/index.html" target="_blank" class="text-link">Visit Website</a>
+			
+		</div>
+	</section>
+	
+	<!-- PROJECT 2: CORE & CO. -->
+	<section class="project-entry">
+		
+		<div class="project-image">
+			<img src="images/core-preview.jpg" alt="Preview of Core & Co.">
+		</div>
+		
+		<div class="project-info">
+			<p class="project-number">02 / BOOTSTRAP</p>
+			
+			<h2>Core & Co.</h2>
+			
+			<p>
+				This is a fitness and wellness website that I designed to help people navigate their workout journeys. It includes a health survery/form to find what works for the individual. I used Bootstrap to create my Core & Co. website that is organized with multiple sections.
+			</p>
+			<h3>My Requirments</h3>
+			<ul>
+				<li>Use a Bootstrap template on W3Schools</li>
+				<li>Design a registration from for the website that included several controls</li>
+				<li>To validate the pages</li>
+				<li>Use several images</li>
+				<li>Upload all the files to GitHub respository</li>
+			</ul>
+			<h3>What I Learned</h3>
+			
+			<p>
+				This project helped me understand how Bootstrap works, use its built-in layout features, and make a website that is responsive. 
+				I also learned that a website doesn't always have to have multiple pages to be functional or look nice.
+			</p>
+			
+			<a href="../bootstrapws/index.html" target="_blank" class="text-link">Visit Website</a>
+		</div>
+	</section>
+	
+	<!-- PROJECT 3: IMAGERY ASSIGNMENT -->
+	<section class="project-entry">
+		
+		<div class="project-image">
+			<img src="images/imagery-preview.jpg" alt="Preview of my imagery assignment">
+		</div>
+		
+		<div class="project-info">
+		
+			<p class="project-number">03 / VISUAL DESIGN</p>
+			<h2>Imagery Assignment</h2>
+			
+			<p>
+				This project focused on me using Pixlr to resize, crop, and adjust my images to fit my websites. I explored how visuals can help create a more engaging website.
+			</p>
+			
+			<h3>What I Learned</h3>
+			<p>
+				I learned how to select, edit, and organized my images for websites.
+			</p>
+			
+		</div>
+	</section>
+	
+	<!-- PROJECT 04: PORTFOLIO TREASURE HUNT -->
+	<section class="tresure-hunt" id="treasure-hunt">
+	
+		<p class="project-number">04 / INTERACTIVE DESIGN</p>
+		
+		<h2>The Portfolio Hunt</h2>
+		
+		<p>
+			For my final portfolio, I created an interactive quiz that allows vistitors to explore my websites and test their knowledge of my projects. The quiz includes five multiple-choice questions, answer feedback, and a scoreboard that tracts the visitor's points.
+		</p>
+		
+		<h3>What I Learned</h3>
+		<p>
+			I learned how to use some JavaScript, which I had not used in my previous websites. It allowed me to go beyond basic HTML and CSS. 
+		</p>
+		
+		<div class="scoreboard">
+			<h3 id="score-display">Score 0 / 5</h3>
+		</div>
+		
+		<div class="quiz-box">
+		
+			<h3>Question 01: The Baker's Life</h3>
+			
+			<p>What is the name of my cat?</p>
+			
+			<form id="treasure-form">
+			
+				<label class="quiz-option">
+					<input type="radio" name="answer" value="Luna">
+					Luna
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="answer" value="Milo">
+					Milo
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="answer" value="Garfield">
+					Garfield
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="answer" value="Charlie">
+					Charlie
+				</label>
+				
+				<button type="submit" class="quiz-button">
+					Submit answer
+				</button>
+				
+			</form>
+			
+			<p id="quiz-feedback"></p>
+		</div>
+		
+		<div class="quiz-box">
+		
+			<h3>Question 02: Detect the Recipe</h3>
+			
+			<p>What is one recipe featured on the Baking Blog?</p>
+			
+			<form id="recipe-form">
+			
+				<label class="quiz-option">
+					<input type="radio" name="recipe-answer" value="No Bake Cookies">
+					No Bake Cookies
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="recipe-answer" value="Chocolate Cake">
+					Chocolate Cake
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="recipe-answer" value="Vanilla Pudding">
+					Vanilla Pudding
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="recipe-answer" value="Banana Bread">
+					Banana Bread
+				</label>
+				
+				<button type="submit" class="quiz-button">
+					Submit answer
+				</button>
+				
+			</form>
+			
+			<p id="recipe-feedback"></p>
+		</div>
+		
+		<div class="quiz-box">
+			<h3>Question 03: Wellness Explorer</h3>
+			<p>What is the name of the wellness section on Core & Co.?</p>
+			
+			<form id="wellness-form">
+				<label class="quiz-option">
+					<input type="radio" name="wellness-answer" value="Everyday Edit">
+					Everyday Edit
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="wellness-answer" value="Daily Balance">
+					Daily Balance
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="wellness-answer" value="Healthy Living">
+					Healthy Living
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="wellness-answer" value="Wellness Weekly">
+					Wellness Weekly
+				</label>
+				
+				<button type="submit" class="quiz-button">
+					Submit Answer
+				</button>
+			</form>
+			<p id="wellness-feedback"></p>
+		</div>
+		
+		<div class="quiz-box">
+			<h3>Question 04: Website Builder</h3>
+			<p>Which framework did I use to build Core & Co.?</p>
+			
+			<form id="framework-form">
+				<label class="quiz-option">
+					<input type="radio" name="framework-answer" value="Foundation">
+					Foundation
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="framework-answer" value="Bulma">
+					Bulma
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="framework-answer" value="Bootstrap">
+					Bootstrap
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="framework-answer" value="Tailwind">
+					Tailwind
+				</label>
+				
+				<button type="submit" class="quiz-button">
+					Submit Answer
+				</button>
+			</form>
+			<p id="framework-feedback"></p>
+		</div>
+		
+		<div class="quiz-box">
+			<h3>Question 05: Portfolio Finder</h3>
+			<p>What are the three main pages visitors can navigate between on my portfolio website?</p>
+			
+			<form id="portfolio-form">
+				<label class="quiz-option">
+					<input type="radio" name="portfolio-answer" value="Gallery, Projects, Recipes">
+					Gallery, Projects, Recipes
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="portfolio-answer" value="Home, Wellness, About Me">
+					Home, Wellness, About Me
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="portfolio-answer" value="Contact, Blog, Home">
+					Contact, Blog, Home
+				</label>
+				
+				<label class="quiz-option">
+					<input type="radio" name="portfolio-answer" value="Home, Projects, About Me">
+					Home, Projects, About Me
+				</label>
+				
+				<button type="submit" class="quiz-button">
+					Submit Answer
+				</button>
+			</form>
+			<p id="portfolio-feedback"></p>
+		</div>
+	
+	</section>
+	
+	<script>
+	
+	let score = 0;
+	
+	let completedQuestions = {
+		cat: false,
+		recipe: false,
+		wellness: false,
+		framework: false,
+		portfolio: false,
+	};
+	
+	function updateScore() {
+		document.getElementById("score-display").textContent = 
+			"Score: " + score + "/5";
+	}
+	function addPoint(question) {
+		if(!completedQuestions[question]) {
+			score++;
+			completedQuestions[question] = true;
+			updateScore();
+		}
+	}
+	document.getElementById("treasure-form").addEventListener("submit", function(event) {
+		event.preventDefault();
+		let selectedAnswer = document.querySelector('input[name="answer"]:checked');
+		let feedback = document.getElementById("quiz-feedback");
+		if (!selectedAnswer) {
+			feedback.textContent = "Choose an answer first!";
+			return;
+		}
+			
+		if (selectedAnswer.value === "Milo") {
+			feedback.textContent = "Correct! You found the answer! +1 point";
+			addPoint("cat");
+		} else {
+			feedback.textContent = "Not quite! Keep looking and try again.";
+		}
+	});
+	
+	document.getElementById("recipe-form").addEventListener("submit", function(event) {
+		event.preventDefault();
+		let selectedRecipe = document.querySelector('input[name="recipe-answer"]:checked');
+		let feedback = document.getElementById("recipe-feedback");
+		if (!selectedRecipe) {
+			feedback.textContent = "Choose an answer first!";
+			return;
+		}
+			
+		if (selectedRecipe.value === "No Bake Cookies") {
+			feedback.textContent = "Correct! You found the answer! +1 point";
+			addPoint("recipe");
+		} else {
+			feedback.textContent = "Not quite! Take another look at my recipes.";
+		}
+		
+	});
+	
+	document.getElementById("wellness-form").addEventListener("submit", function(event) {
+		event.preventDefault();
+		let selectedWellness = document.querySelector('input[name="wellness-answer"]:checked');
+		let feedback = document.getElementById("wellness-feedback");
+		if (!selectedWellness) {
+			feedback.textContent = "Choose an answer first!";
+			return;
+		}
+			
+		if (selectedWellness.value === "Everyday Edit") {
+			feedback.textContent = "Correct! You found the answer! +1 point";
+			addPoint("wellness");
+		} else {
+			feedback.textContent = "Not quite! Take another look at my website.";
+		}
+		
+	});
+	
+	document.getElementById("framework-form").addEventListener("submit", function(event) {
+		event.preventDefault();
+		let selectedFramework = document.querySelector('input[name="framework-answer"]:checked');
+		let feedback = document.getElementById("framework-feedback");
+		if (!selectedFramework) {
+			feedback.textContent = "Choose an answer first!";
+			return;
+		}
+			
+		if (selectedFramework.value === "Bootstrap") {
+			feedback.textContent = "Correct! You found the answer! +1 point";
+			addPoint("framework");
+		} else {
+			feedback.textContent = "Not quite! Take another look at my paragraph.";
+		}
+		
+	});
+	
+	document.getElementById("portfolio-form").addEventListener("submit", function(event) {
+		event.preventDefault();
+		let selectedPortfolio = document.querySelector('input[name="portfolio-answer"]:checked');
+		let feedback = document.getElementById("portfolio-feedback");
+		if (!selectedPortfolio) {
+			feedback.textContent = "Choose an answer first!";
+			return;
+		}
+			
+		if (selectedPortfolio.value === "Home, Projects, About Me") {
+			feedback.textContent = "Correct! You found the answer! +1 point";
+			addPoint("portfolio");
+		} else {
+			feedback.textContent = "Not quite! Take another look at my navigation bar.";
+		}
+		
+	});
+	</script>
+	<footer> 
+		<p>&copy; 2026 Ari Miller / Portfolio</p>
+	</footer>
+</body>
+</html>
